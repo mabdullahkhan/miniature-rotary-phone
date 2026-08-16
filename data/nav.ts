@@ -1,0 +1,15 @@
+export const nav = [
+  { label: "About", href: "/about" },
+  { label: "Research", href: "/research" },
+  { label: "R&D", href: "/rnd" },
+  { label: "Innovation", href: "/innovation" },
+  { label: "Products", href: "/products" },
+  { label: "Ventures", href: "/ventures" },
+  { label: "Impact", href: "/impact" },
+  { label: "Publications", href: "/publications" },
+  { label: "Projects", href: "/projects" },
+  { label: "Team", href: "/team" },
+  { label: "Collaborations", href: "/collaborations" },
+  { label: "News", href: "/news" },
+  { label: "Contact", href: "/contact" },
+];
